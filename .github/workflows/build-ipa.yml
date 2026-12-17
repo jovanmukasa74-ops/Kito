@@ -11,13 +11,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Unzip the project
+        run: unzip -q ./*.zip -d app
+
       - name: Install XcodeGen
         run: brew install xcodegen
 
       - name: Generate the Xcode project
+        working-directory: app
         run: xcodegen generate
 
       - name: Build
+        working-directory: app
         run: |
           xcodebuild -project Nector.xcodeproj -scheme Nector \
             -configuration Release -sdk iphoneos \
@@ -27,6 +32,7 @@ jobs:
             build
 
       - name: Make the IPA
+        working-directory: app
         run: |
           mkdir -p Payload
           cp -R build/Build/Products/Release-iphoneos/Nector.app Payload/
@@ -35,4 +41,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: Nector-ipa
-          path: Nector.ipa
+          path: app/Nector.ipa

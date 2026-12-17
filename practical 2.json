@@ -1,0 +1,302 @@
+[
+ {
+  "id": 1,
+  "t": "Take a first look at the Trade screen",
+  "level": "Beginner",
+  "mins": 10,
+  "tab": "Trade",
+  "goal": "Learn where everything is on the practice terminal before risking any (virtual) money.",
+  "steps": [
+   "Open the Trade tab and make sure \"Simulated\" is selected under Price source.",
+   "Pick EURUSD. Switch the timeframe buttons and watch how the candles change.",
+   "Tap Latest to jump back to the newest candle, and use the zoom buttons to see more or fewer candles.",
+   "Turn on SMA 50, then EMA 20, then Bands. Turn them off again one by one.",
+   "Open the History and Journal tabs. They are empty now; you will fill them in later lessons."
+  ],
+  "example": "A candle shows four prices: open, high, low, close. A green candle closed above its open; a red one closed below it. The wick is the extreme price reached during that period.",
+  "checks": [
+   "I can name the open, high, low and close of any candle",
+   "I switched timeframes and found the Latest button",
+   "I turned an indicator on and off",
+   "I know where History and Journal are"
+  ]
+ },
+ {
+  "id": 2,
+  "t": "Calculate pip value (EURUSD and USDJPY)",
+  "level": "Beginner",
+  "mins": 15,
+  "tab": "Calculator",
+  "goal": "Work out what one pip is worth in dollars so you always know what a price move costs you.",
+  "steps": [
+   "Open the Calculator tab and choose EURUSD.",
+   "Look at the pip value for 1.00 lot, then change the lot size to 0.10 and 0.01 and watch it scale.",
+   "Choose USDJPY. Enter the current price. Notice the pip value changes with the price.",
+   "Write down both answers in your Journal tab notes before checking them."
+  ],
+  "example": "EURUSD: 1 standard lot is 100,000 units, so 1 pip (0.0001) = $10. At 0.10 lot a pip is $1, at 0.01 lot it is $0.10.\n\nUSDJPY at 150.00: 1 pip is 0.01 yen. For 1 lot that is 100,000 x 0.01 = 1,000 yen, and 1,000 / 150 = about $6.67 per pip.",
+  "checks": [
+   "EURUSD 0.10 lot = $1 per pip (I checked it)",
+   "USDJPY pip value is about $6.67 at 150.00 per 1 lot",
+   "I understand why the JPY value changes when the price changes"
+  ]
+ },
+ {
+  "id": 3,
+  "t": "Size a trade from your risk (EURUSD)",
+  "level": "Beginner",
+  "mins": 20,
+  "tab": "Calculator",
+  "goal": "Decide the lot size before you trade, using a fixed percentage of your account.",
+  "steps": [
+   "Pick an account size and a risk percentage. Beginners should use 1% or less.",
+   "Decide where your stop loss goes first (the price that proves your idea wrong). Count the pips.",
+   "In Calculator, open Position size from risk and enter balance, risk % and stop distance.",
+   "Round the lot size DOWN to the nearest 0.01 and check the real risk is still at or under your limit."
+  ],
+  "example": "Account $1,000, risk 1% = $10. Stop loss 20 pips on EURUSD.\nLots = $10 / (20 pips x $10 per pip) = 0.05 lot.\nCheck: 0.05 lot = 5,000 units, so 1 pip = $0.50, and 20 pips = $10. Correct.",
+  "checks": [
+   "I chose the stop first, then the lot size",
+   "I got 0.05 lot for the example above",
+   "I rounded down, never up"
+  ]
+ },
+ {
+  "id": 4,
+  "t": "Size a trade on USDJPY",
+  "level": "Beginner",
+  "mins": 15,
+  "tab": "Calculator",
+  "goal": "Practise position sizing on a yen pair, where the pip value is not $10.",
+  "steps": [
+   "Choose USDJPY in Calculator and enter the current price.",
+   "Use a $2,000 balance, 1% risk and a 25 pip stop.",
+   "Read the lot size the calculator gives, then check it by hand using the example."
+  ],
+  "example": "Risk $20, stop 25 pips, price 150.00.\nPip value per lot = 1,000 yen / 150 = $6.67.\nLots = 20 / (25 x 6.67) = 0.12 lot.\nCheck: 0.12 x 25 x 6.67 = about $20.",
+  "checks": [
+   "I got about 0.12 lot",
+   "I can explain why the answer differs from EURUSD",
+   "I tried a different price and saw the result change"
+  ]
+ },
+ {
+  "id": 5,
+  "t": "Size a gold (XAUUSD) trade",
+  "level": "Intermediate",
+  "mins": 20,
+  "tab": "Calculator",
+  "goal": "Gold moves in dollars, not pips like currencies. Learn to size it safely because it moves fast.",
+  "steps": [
+   "Choose XAUUSD. Note the contract size: 100 oz per lot.",
+   "Decide the stop in dollars of price movement (for example $5).",
+   "Enter a $5,000 balance and 1% risk, so you risk $50.",
+   "Compare the lot size to what you would have used on EURUSD. Gold usually needs a smaller size."
+  ],
+  "example": "Risk $50, stop $5 (50 points of 0.1).\nOne lot is 100 oz, so a $1 move = $100 per lot.\nLots = $50 / ($5 x 100) = 0.10 lot.\nCheck: 0.10 lot = 10 oz, and 10 oz x $5 = $50.",
+  "checks": [
+   "I got 0.10 lot",
+   "I know a $1 gold move on 1 lot = $100",
+   "I understand why gold needs smaller lots than a similar stop on a currency pair"
+  ]
+ },
+ {
+  "id": 6,
+  "t": "Place your first demo trade with SL and TP",
+  "level": "Beginner",
+  "mins": 20,
+  "tab": "Trade",
+  "goal": "Open and close a practice trade the right way: stop loss and take profit set before you click.",
+  "steps": [
+   "In Trade, pick EURUSD and use the 0.01 lot button, or tap Size lots to size from your risk.",
+   "Choose a stop loss and a take profit that give at least 1:2 risk to reward.",
+   "Tap BUY or SELL once, and check the trade shows in the open list with your SL and TP.",
+   "Speed the clock up with 60× and watch the trade. Do not move the stop further away.",
+   "When it closes, open History and read the result."
+  ],
+  "example": "BUY EURUSD at 1.0850. Stop loss 1.0830 (20 pips away). Take profit 1.0890 (40 pips away).\nRisk 20 pips, reward 40 pips, so reward to risk is 1:2.\nAt 0.10 lot: risk $20, potential profit $40.",
+  "checks": [
+   "I set SL and TP before entering",
+   "My reward to risk was at least 1:2",
+   "I read the result in History",
+   "I did not move my stop away from price"
+  ]
+ },
+ {
+  "id": 7,
+  "t": "Work out spread cost and margin",
+  "level": "Beginner",
+  "mins": 15,
+  "tab": "Calculator",
+  "goal": "Know the real cost of entering a trade and how much margin it locks up.",
+  "steps": [
+   "Pick EURUSD and a 0.10 lot size.",
+   "Find the spread shown on the Trade screen, multiply by the pip value to get the cost.",
+   "Enter leverage 1:100 and work out the margin for the position.",
+   "Repeat at 1:30. See how much more margin is needed."
+  ],
+  "example": "Spread 1.2 pips at 0.10 lot: 1.2 x $1 = $1.20 cost the moment you open.\nMargin: 0.10 lot = 10,000 EUR = $10,850 at 1.0850. At 1:100 you need $108.50; at 1:30 you need $361.67.\nMore leverage means less margin, but it does not make the trade safer.",
+  "checks": [
+   "Spread cost = $1.20 in the example",
+   "Margin at 1:100 = $108.50",
+   "I understand leverage does not reduce risk"
+  ]
+ },
+ {
+  "id": 8,
+  "t": "Mark support and resistance, then trade the bounce",
+  "level": "Intermediate",
+  "mins": 25,
+  "tab": "Trade",
+  "goal": "Draw levels on a chart and take a planned trade from one.",
+  "steps": [
+   "On a 1H chart, tap the Level tool and mark two or three places where price turned at least twice.",
+   "Wait for price to return to a level and show a rejection candle (a long wick against the level).",
+   "Enter in the direction of the bounce, with the stop just beyond the level and the target at the next level.",
+   "Use Clear and Undo to practise redrawing until the levels look clean."
+  ],
+  "example": "Price bounced off 1.0800 twice. It returns to 1.0802 and prints a long lower wick. BUY at 1.0805, stop 1.0790 (15 pips), target 1.0840 (35 pips).\nReward to risk = 35 / 15 = 2.3.",
+  "checks": [
+   "I marked levels with at least two touches each",
+   "I waited for a rejection candle",
+   "My target was at the next level, not a guess"
+  ]
+ },
+ {
+  "id": 9,
+  "t": "Test a moving average crossover",
+  "level": "Intermediate",
+  "mins": 25,
+  "tab": "Trade",
+  "goal": "Use the built-in tester to see how a simple strategy really performs before using it.",
+  "steps": [
+   "Open the Strategies and tester tab.",
+   "Choose a moving average crossover strategy and a timeframe, then tap Run backtest.",
+   "Note the win rate, profit factor and maximum drawdown.",
+   "Tap Compare all strategies and note which one did best and which did worst.",
+   "Change the pair and run it again. Does the result hold?"
+  ],
+  "example": "A strategy with a 40% win rate can still be profitable if winners are twice as big as losers: 0.4 x 2R - 0.6 x 1R = +0.2R per trade. A 70% win rate with tiny winners and large losers can lose money.",
+  "checks": [
+   "I ran a backtest and wrote down the results",
+   "I compared strategies",
+   "I tested a second pair and compared the results",
+   "I understand one good result proves nothing"
+  ]
+ },
+ {
+  "id": 10,
+  "t": "Check correlation before adding a trade",
+  "level": "Intermediate",
+  "mins": 15,
+  "tab": "Trade",
+  "goal": "Avoid taking the same bet twice by accident.",
+  "steps": [
+   "Open EURUSD and GBPUSD on the same timeframe and compare how they move.",
+   "Now compare EURUSD with USDCHF. They usually move in opposite directions.",
+   "Before every trade, ask: am I already long or short the same currency?"
+  ],
+  "example": "Long EURUSD and long GBPUSD are both short USD. If the dollar rallies, both lose, so you really have about double the risk. If you risk 1% on each, treat it as roughly 2% on one idea, or cut each position in half.",
+  "checks": [
+   "I compared EURUSD and GBPUSD",
+   "I found a pair that moves the opposite way",
+   "I know my total exposure to each currency"
+  ]
+ },
+ {
+  "id": 11,
+  "t": "Plan around the economic calendar",
+  "level": "Intermediate",
+  "mins": 15,
+  "tab": "Trade",
+  "goal": "Know when big news hits so spreads and sudden moves do not surprise you.",
+  "steps": [
+   "Open the Learn tab in Trade and read the calendar lesson.",
+   "List the high impact events for your pairs this week: interest rate decisions, inflation, jobs reports.",
+   "Choose a rule: no new trades 30 minutes before and after high impact news.",
+   "Watch what the price does around one event on a fast clock in the simulator."
+  ],
+  "example": "US Non-Farm Payrolls come out on the first Friday of each month. Spreads widen and price can jump 30 to 80 pips in seconds. Many traders stay flat or use half size.",
+  "checks": [
+   "I wrote down this week's high impact events",
+   "I chose a news rule and wrote it down",
+   "I watched price move around a news time"
+  ]
+ },
+ {
+  "id": 12,
+  "t": "Keep a trade journal and compute expectancy",
+  "level": "Intermediate",
+  "mins": 25,
+  "tab": "Trade",
+  "goal": "Turn your practice trades into numbers that tell you if your method works.",
+  "steps": [
+   "After each demo trade, open Journal and record the reason for entry, the plan, and how you felt.",
+   "After 10 trades, count wins and losses and measure each result in R (multiples of the amount you risked).",
+   "Compute your expectancy and write down what to improve."
+  ],
+  "example": "10 trades: 4 wins averaging +2R and 6 losses at -1R.\nExpectancy = (0.4 x 2) - (0.6 x 1) = +0.2R per trade.\nOver 100 trades risking $10 each, that is about +$200.",
+  "checks": [
+   "I journalled at least 10 trades",
+   "I calculated my win rate and average R",
+   "I wrote one change to try next"
+  ]
+ },
+ {
+  "id": 13,
+  "t": "Understand drawdown and recovery",
+  "level": "Intermediate",
+  "mins": 10,
+  "tab": "Calculator",
+  "goal": "See why protecting your account matters more than winning fast.",
+  "steps": [
+   "Use the Calculator to work out the gain needed to recover from each loss.",
+   "Decide your maximum drawdown limit (for example 10%) and your rule when you hit it, such as stop trading for the day."
+  ],
+  "example": "Lose 10%, you need +11.1% to recover.\nLose 20%, you need +25%.\nLose 50%, you need +100%.\nFormula: needed gain = loss / (1 - loss).",
+  "checks": [
+   "I calculated recovery for 10%, 20% and 50% losses",
+   "I wrote my daily and weekly loss limits"
+  ]
+ },
+ {
+  "id": 14,
+  "t": "Run your pre-trade checklist",
+  "level": "Intermediate",
+  "mins": 15,
+  "tab": "Trade",
+  "goal": "Use the same checks before every entry so that you trade a plan instead of a feeling.",
+  "steps": [
+   "Write your checklist on paper or in Journal.",
+   "Before the next five demo trades, tick every item before you tap BUY or SELL.",
+   "Skip any trade where one item fails."
+  ],
+  "example": "Checklist: 1) Trend on higher timeframe agrees. 2) Entry at a level. 3) Stop placed first. 4) Reward to risk at least 1:2. 5) Risk is 1% or less. 6) No high impact news soon. 7) Not already exposed to the same currency.",
+  "checks": [
+   "I wrote my checklist",
+   "I used it on five trades",
+   "I skipped at least one trade because it failed a check"
+  ]
+ },
+ {
+  "id": 15,
+  "t": "Pass the demo-to-live gate",
+  "level": "Advanced",
+  "mins": 30,
+  "tab": "Trade",
+  "goal": "Set clear numbers you must hit on demo before even thinking about real money.",
+  "steps": [
+   "Complete at least 30 demo trades using your full plan.",
+   "Check: positive expectancy, maximum drawdown under 10%, and you followed your rules on at least 90% of trades.",
+   "If you fail any check, stay on demo and fix that one thing.",
+   "If you pass, start live with the smallest size your broker allows and money you can afford to lose."
+  ],
+  "example": "30 trades is a minimum, not proof. Many traders do 100 or more. Live trading adds fear and greed that demo cannot copy, so reduce size further for the first month.",
+  "checks": [
+   "30 or more trades logged",
+   "Expectancy above zero",
+   "Maximum drawdown under 10%",
+   "Rules followed on 90% of trades"
+  ]
+ }
+]

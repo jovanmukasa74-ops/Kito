@@ -1,0 +1,2 @@
+Put MySql.Data.dll (version 6.9.x, the net45 one) in this folder.
+See README.txt, step 2.

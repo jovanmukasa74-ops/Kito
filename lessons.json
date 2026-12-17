@@ -1,0 +1,282 @@
+[
+ {
+  "id": 1,
+  "t": "1. Beginner: What is Forex?",
+  "c": "Forex is the market where currencies are exchanged. It is open 24 hours a day, five days a week.\n\nParticipants include central banks, banks, companies, funds and individual traders."
+ },
+ {
+  "id": 2,
+  "t": "2. Beginner: Currency Pairs",
+  "c": "In EUR/USD, EUR is the base and USD is the quote.\n\nMajors include USD, e.g. EUR/USD, GBP/USD, USD/JPY. Crosses exclude USD, e.g. EUR/GBP. Exotics include a less traded currency and usually cost more."
+ },
+ {
+  "id": 3,
+  "t": "3. Beginner: Bid, Ask and Spread",
+  "c": "You sell at the bid and buy at the ask.\n\nThe spread is the difference. Brokers may also charge commission."
+ },
+ {
+  "id": 4,
+  "t": "4. Beginner: Buy and Sell",
+  "c": "Buy (go long) if you expect the pair to rise.\n\nSell (go short) if you expect it to fall."
+ },
+ {
+  "id": 5,
+  "t": "5. Beginner: Pips and Lots",
+  "c": "A pip is usually 0.0001, or 0.01 for JPY pairs.\n\nStandard lot 100,000 units, mini 10,000, micro 1,000.\n\nOn EUR/USD one pip is $10, $1 or $0.10 respectively."
+ },
+ {
+  "id": 6,
+  "t": "6. Beginner: Leverage and Margin",
+  "c": "Margin is the deposit held for a trade.\n\n0.10 lot EUR/USD at 1.1000 is worth $11,000. At 1:100 leverage the margin is $110.\n\nLeverage magnifies losses as much as profits. A margin call or stop out can close your trades."
+ },
+ {
+  "id": 7,
+  "t": "7. Beginner: Order Types",
+  "c": "Market order: trade now.\n\nBuy limit: buy below current price. Sell limit: sell above.\n\nBuy stop: buy above current price. Sell stop: sell below.\n\nStop loss, take profit and trailing stop manage an open trade."
+ },
+ {
+  "id": 8,
+  "t": "8. Beginner: Trading Sessions",
+  "c": "Main sessions are Sydney, Tokyo, London and New York.\n\nThe London and New York overlap is usually very active, roughly afternoon to evening in Uganda. Exact hours shift with daylight saving."
+ },
+ {
+  "id": 9,
+  "t": "9. Beginner: Choosing a Broker",
+  "c": "Check the licence directly with the regulator. In Uganda ask the Capital Markets Authority.\n\nCompare spreads, commission, swap fees and withdrawal rules.\n\nNever give anyone your password."
+ },
+ {
+  "id": 10,
+  "t": "10. Intermediate: Candlesticks",
+  "c": "Each candle shows open, high, low and close.\n\nDoji: open and close nearly equal, shows indecision.\n\nHammer: long lower wick after a fall.\n\nEngulfing: a body that covers the previous body.\n\nPatterns need context and often fail."
+ },
+ {
+  "id": 11,
+  "t": "11. Intermediate: Trends",
+  "c": "Uptrend: higher highs and higher lows.\n\nDowntrend: lower highs and lower lows.\n\nRange: price moves sideways."
+ },
+ {
+  "id": 12,
+  "t": "12. Intermediate: Support and Resistance",
+  "c": "Support is where falls have often stopped. Resistance is where rises have often stopped.\n\nA broken level may change role. Treat levels as zones."
+ },
+ {
+  "id": 13,
+  "t": "13. Intermediate: Chart Patterns",
+  "c": "Reversal: head and shoulders, double top, double bottom.\n\nContinuation: flags, pennants, triangles.\n\nWait for confirmation, and beware false breakouts."
+ },
+ {
+  "id": 14,
+  "t": "14. Intermediate: Moving Averages",
+  "c": "A simple moving average is the average of recent closes. An exponential one weights recent prices more.\n\nCommon periods are 20, 50 and 200. They lag price."
+ },
+ {
+  "id": 15,
+  "t": "15. Intermediate: RSI, MACD, Bollinger, ATR",
+  "c": "RSI: above 70 is called overbought, below 30 oversold. It can stay there in strong trends.\n\nMACD: shows momentum using two averages.\n\nBollinger Bands: show volatility around an average.\n\nATR: average size of price movement, useful for stop distance."
+ },
+ {
+  "id": 16,
+  "t": "16. Intermediate: Fibonacci",
+  "c": "Common retracement levels are 38.2, 50 and 61.8 percent.\n\nUse them with other evidence, not alone."
+ },
+ {
+  "id": 17,
+  "t": "17. Intermediate: Fundamental Analysis",
+  "c": "Watch interest rates, inflation, employment, GDP and central bank statements.\n\nMarkets react to the difference between results and expectations."
+ },
+ {
+  "id": 18,
+  "t": "18. Intermediate: Risk and Position Size",
+  "c": "Lots = money risked / (stop in pips x pip value per lot).\n\nExample: risk $100, stop 50 pips, $10 per pip: 100 / 500 = 0.20 lot."
+ },
+ {
+  "id": 19,
+  "t": "19. Intermediate: Reward to Risk",
+  "c": "Risking 20 pips to gain 40 is 1:2.\n\nBefore costs, 1:2 breaks even at a win rate of about 33 percent."
+ },
+ {
+  "id": 20,
+  "t": "20. Advanced: Multiple Time Frames",
+  "c": "Use a higher chart for direction, such as daily.\n\nUse a middle chart for the setup and a lower chart for entry."
+ },
+ {
+  "id": 21,
+  "t": "21. Advanced: Price Action and Market Structure",
+  "c": "Study swing highs and lows, breaks of structure and retests.\n\nIdeas such as supply and demand zones or liquidity sweeps are interpretations. Test them."
+ },
+ {
+  "id": 22,
+  "t": "22. Advanced: Strategies",
+  "c": "Trend following: trade pullbacks in a trend.\n\nBreakout: trade a move out of a range.\n\nRange: buy near support, sell near resistance.\n\nStyles: scalping, day, swing and position trading."
+ },
+ {
+  "id": 23,
+  "t": "23. Advanced: Correlation",
+  "c": "EUR/USD and GBP/USD often move together. USD/CHF often moves opposite to EUR/USD.\n\nSeveral related trades can multiply your risk. Correlations change."
+ },
+ {
+  "id": 24,
+  "t": "24. Advanced: Swaps and Carry",
+  "c": "Holding overnight may earn or cost swap.\n\nCarry trades seek interest differences but can lose heavily when exchange rates move."
+ },
+ {
+  "id": 25,
+  "t": "25. Advanced: Intermarket and Sentiment",
+  "c": "Gold, oil, bond yields and shares can relate to currencies.\n\nThe COT report shows futures positioning, with a delay."
+ },
+ {
+  "id": 26,
+  "t": "26. Expert: Trading Plan",
+  "c": "Write down pairs, times, entry rules, stop, target, risk per trade and daily loss limit.\n\nFollow it the same way every time."
+ },
+ {
+  "id": 27,
+  "t": "27. Expert: Backtesting and Forward Testing",
+  "c": "Test rules on past data, including spread and slippage. Collect many trades, for example 100 or more.\n\nAvoid overfitting. Then test on demo with new data."
+ },
+ {
+  "id": 28,
+  "t": "28. Expert: Expectancy",
+  "c": "Expectancy = (win rate x average win) - (loss rate x average loss).\n\nExample: 40 percent wins of 2R and 60 percent losses of 1R gives +0.2R per trade. R is the amount risked."
+ },
+ {
+  "id": 29,
+  "t": "29. Expert: Drawdown",
+  "c": "A 20 percent loss needs a 25 percent gain to recover. A 50 percent loss needs 100 percent.\n\nReduce risk during losing periods."
+ },
+ {
+  "id": 30,
+  "t": "30. Expert: Journal and Review",
+  "c": "Record date, pair, reason, entry, exit, result, screenshot and emotion.\n\nReview weekly and find repeated mistakes."
+ },
+ {
+  "id": 31,
+  "t": "31. Expert: Psychology",
+  "c": "Control fear, greed, revenge trading and overtrading.\n\nStop for the day when your loss limit is reached."
+ },
+ {
+  "id": 32,
+  "t": "32. Expert: Automated Trading",
+  "c": "MetaTrader robots are written in MQL4 or MQL5.\n\nTest carefully. Be very suspicious of robots sold with guaranteed profits."
+ },
+ {
+  "id": 33,
+  "t": "33. Expert: Funded Accounts, Tax and Records",
+  "c": "Prop firm challenges charge fees and have strict rules. Many people fail them.\n\nKeep records and ask the Uganda Revenue Authority or a tax adviser what you owe."
+ },
+ {
+  "id": 34,
+  "t": "34. Avoiding Scams",
+  "c": "Warning signs: guaranteed returns, pressure to deposit, account managers asking for money, and blocked withdrawals."
+ },
+ {
+  "id": 35,
+  "t": "35. How to Use This System",
+  "c": "Study one lesson at a time. Take the Quiz. Use the Pip Calculator.\n\nPractise with 0.01 lots with SL and TP set. Prices here are random, not real."
+ },
+ {
+  "id": 36,
+  "t": "36. Apps and a Study Roadmap",
+  "c": "Apps: BabyPips (course), TradingView (charts, paper trading), MetaTrader 4 or 5 (demo), Forex Factory (calendar).\n\nMonth 1: beginner lessons. Months 2 and 3: charts and risk. Months 4 to 6: one strategy, backtest and demo.\n\nGo live only if results are consistent, with money you can afford to lose. This is a guide, not a promise of success."
+ },
+ {
+  "id": 37,
+  "t": "37. Reference: The 8 Major Currencies",
+  "c": "Almost all forex trading is built from eight currencies. Know each one's personality.\n\nUSD, US dollar (\"buck\"). The world's reserve currency, on one side of about 9 in 10 trades. Central bank: the Federal Reserve (Fed). Tends to rise in a crisis.\nEUR, euro. Second most traded. Central bank: the European Central Bank (ECB). Moves on eurozone growth, inflation and ECB vs Fed rates.\nJPY, Japanese yen. Central bank: Bank of Japan (BoJ). Very low interest rates for decades, so it is a funding currency for carry trades and a safe haven in stress. The Ministry of Finance can intervene to stop sharp falls.\nGBP, British pound (\"sterling\"). Central bank: Bank of England (BoE). Large daily ranges and sharp news spikes.\nCHF, Swiss franc (\"Swissie\"). Central bank: Swiss National Bank (SNB). Classic safe haven. The SNB has stepped into the market before.\nAUD, Australian dollar (\"Aussie\"). Central bank: Reserve Bank of Australia (RBA). Commodity currency tied to iron ore, gold and China demand. Rises when investors feel confident (risk-on).\nCAD, Canadian dollar (\"Loonie\"). Central bank: Bank of Canada (BoC). Strongly linked to the oil price.\nNZD, New Zealand dollar (\"Kiwi\"). Central bank: Reserve Bank of New Zealand (RBNZ). Linked to dairy prices and risk appetite. The smallest of the eight, so spreads are wider.\n\nRisk-on: investors buy AUD, NZD, CAD and stocks. Risk-off: they buy USD, JPY, CHF and gold."
+ },
+ {
+  "id": 38,
+  "t": "38. Reference: Major Pairs (the 7)",
+  "c": "Majors all contain USD. They have the highest volume and the tightest spreads.\n\nEURUSD, \"Fiber\". Most traded pair in the world. Spread often under 1 pip. Typical day: 60 to 90 pips. Driven by Fed vs ECB policy and US and eurozone data. Best: London and New York overlap.\n\nGBPUSD, \"Cable\" (named after the old transatlantic telegraph cable). Typical day: 80 to 120 pips. Reacts hard to BoE decisions, UK inflation, jobs data and politics.\n\nUSDJPY, \"Gopher\". Pip is the 2nd decimal. Follows the gap between US and Japanese interest rates, US bond yields and risk mood. Watch for Japanese government intervention near big falls in the yen.\n\nUSDCHF, \"Swissie\". Often moves opposite to EURUSD. Safe haven flows, SNB. Slower and smoother.\n\nAUDUSD, \"Aussie\". China data, metals prices, RBA, risk mood. Active in the Asian session and again in New York.\n\nUSDCAD, \"Loonie\". Oil up usually means CAD stronger, so USDCAD falls. Also Canadian jobs data and BoC. Active in New York.\n\nNZDUSD, \"Kiwi\". RBNZ, dairy auctions, risk mood. Thinner trading, so wider spreads.\n\nRule: USD is the quote in EURUSD, GBPUSD, AUDUSD, NZDUSD (a pip is about $10 per lot). USD is the base in USDJPY, USDCHF, USDCAD (pip value changes with the price)."
+ },
+ {
+  "id": 39,
+  "t": "39. Reference: Minor Pairs (Crosses)",
+  "c": "Minors, or crosses, do not contain USD. Spreads are wider (about 1.5 to 4.5 pips) and each one mixes two currencies' stories. A cross is the ratio of two USD pairs: EURGBP = EURUSD ÷ GBPUSD.\n\nEUR crosses\nEURGBP: calm, often ranges. Best in London.\nEURJPY: follows risk mood and US-Japan yields.\nEURCHF: very slow, shaped by SNB policy.\nEURAUD, EURCAD, EURNZD: Europe vs commodity currencies.\n\nGBP crosses (the most volatile)\nGBPJPY: nicknamed \"Dragon\" or \"Guppy\". Often 150 to 250 pips a day. High risk, use small size.\nGBPCHF, GBPAUD, GBPCAD, GBPNZD: big swings and wide spreads.\n\nJPY crosses (risk barometers)\nAUDJPY, NZDJPY, CADJPY: rise when markets are confident and fall in fear.\nCHFJPY: two safe havens, driven by rate differences.\n\nCommodity crosses\nAUDNZD: calm, mean-reverting. AUDCAD, AUDCHF, NZDCAD, NZDCHF, CADCHF: slower, trend in waves.\n\nTip: pick two or three pairs and learn how they behave. A cross that moves oddly may just be one of its two USD legs moving."
+ },
+ {
+  "id": 40,
+  "t": "40. Reference: Exotic Pairs",
+  "c": "Exotics pair a major currency with the currency of a smaller or emerging economy.\n\nExamples: USDZAR (South African rand), USDMXN (Mexican peso), USDTRY (Turkish lira), USDSEK (Swedish krona), USDNOK (Norwegian krone, oil-linked), USDSGD (Singapore dollar), USDPLN (Polish zloty), USDHKD (Hong Kong dollar, pegged in a narrow band), USDCNH (offshore Chinese yuan), EURTRY, USDHUF, USDINR.\n\nFeatures\nWide spreads, sometimes 20 to 200 pips.\nLarge swap costs or gains: high-rate currencies like MXN and TRY pay a lot when you hold them the right way, which attracts carry traders.\nSudden gaps from politics, sanctions or central bank surprises.\nThin trading outside local hours.\nSome trend a long way in one direction (USDTRY for years).\n\nWho should trade them: experienced traders with small size and wide stops. A beginner should master the majors first. Many brokers do not offer African local currencies other than ZAR."
+ },
+ {
+  "id": 41,
+  "t": "41. Gold (XAUUSD) Complete Guide",
+  "c": "XAUUSD is the price of one troy ounce of gold in US dollars. It is the most traded metal and a favorite of day traders.\n\nContract. At most brokers 1 lot = 100 ounces. A $1 move in gold is $100 per lot, $10 per 0.10 lot, $1 per 0.01 lot (one ounce). Brokers differ in what they call a \"pip\" for gold (often $0.10), so read your broker's contract specification. The pip calculator in this app uses $0.10 per pip.\n\nMargin. Notional = price × 100. At a price of $4,000 and leverage 1:100, one lot needs about $4,000 of margin.\n\nWhat moves gold\nUS dollar: gold usually falls when USD rises.\nReal yields: when interest rates adjusted for inflation fall, gold rises. Watch US 10 year yields.\nFear and war: safe haven buying.\nInflation worries and central bank gold buying.\nFed decisions, US inflation (CPI), US jobs (NFP).\n\nBehavior. Strong trends and sharp reversals. Large daily range (often $20 to $60 depending on price level). Busiest in the London and New York sessions.\n\nRisks. Spread widens at the daily rollover and on news. Weekend gaps. Fast spikes can skip your stop. Trade smaller lots than on forex.\n\nSizing example: account $5,000, risk 1% = $50, stop $10 away. Lots = 50 ÷ (10 × 100) = 0.05 lot."
+ },
+ {
+  "id": 42,
+  "t": "42. Silver, Oil, Indices and Crypto",
+  "c": "Most brokers also offer these CFDs, and the same risk rules apply.\n\nXAGUSD (silver): usually 1 lot = 5,000 ounces. More volatile than gold and also used in industry.\nUSOIL (US crude, WTI): 1 lot = 1,000 barrels. Moves on supply news, OPEC+ decisions, US inventory reports (Wednesdays) and global demand. Linked to CAD and NOK.\nUS30 (Dow Jones), US500 (S&P 500), NAS100 (Nasdaq 100): stock indices. They follow company earnings, rates and risk mood. Best during the US cash session. Quoted in points.\nBTCUSD, ETHUSD (crypto): trade all week, extreme volatility, large gaps in liquidity and big spreads. Treat with the smallest size.\n\nDifferences from forex\nContract sizes vary by broker. Check them first.\nIndices and crypto are quoted in points, not pips.\nOvernight financing and weekend rules differ.\nLeverage is often lower for crypto."
+ },
+ {
+  "id": 43,
+  "t": "43. Pip Value and Position Size for Every Instrument",
+  "c": "Pip value per lot = pip size × contract size, in the quote currency. Then convert to USD.\n\nXXXUSD (EURUSD, GBPUSD, AUDUSD, NZDUSD): 0.0001 × 100,000 = $10 per pip per lot.\nUSDJPY: 0.01 × 100,000 = 1,000 JPY. At 150.00: 1,000 ÷ 150 = $6.67.\nUSDCHF: 10 CHF. At 0.88: 10 ÷ 0.88 = $11.36.\nUSDCAD: 10 CAD. At 1.37: $7.30.\nCrosses: convert the quote currency. EURGBP: 10 GBP × 1.27 = $12.70. GBPJPY: 1,000 JPY ÷ 150 = $6.67.\nGold: $100 per $1 move per lot (about $10 per 0.10 pip).\n\nLots = money at risk ÷ (stop in pips × pip value per lot).\nExample: $10,000, risk 1% = $100, GBPJPY stop 40 pips, pip value $6.67 per lot: 100 ÷ (40 × 6.67) = 0.37 lot.\n\nMargin = lots × contract × price (in USD) ÷ leverage.\n\nUse the Pips tab: choose any instrument, enter price, pips, lots, and it returns profit, margin and the lot size for a given risk."
+ },
+ {
+  "id": 44,
+  "t": "44. Central Banks and Interest Rates",
+  "c": "Interest rates are the strongest long-term driver of currencies. Higher rates attract capital, so a currency tends to rise when its central bank is expected to hike more than others.\n\nCentral banks and meetings per year\nFed (US): FOMC, 8 meetings. ECB: 8. BoE: 8. BoJ: 8. SNB: 4. RBA: 8. BoC: 8. RBNZ: about 7.\n\nWords to know\nHawkish: leaning to higher rates (currency positive).\nDovish: leaning to lower rates (currency negative).\nForward guidance: hints about the future path.\nDot plot: Fed officials' rate projections.\nQE and QT: buying or shrinking bonds to ease or tighten money.\n\nMarkets trade expectations. If a hike is fully priced in, the move may happen before the meeting, and the actual hike can even cause a fall (\"buy the rumor, sell the fact\"). The surprise is what matters, plus the press conference and statement tone.\n\nCompare two banks at once: EURUSD moves on the gap between ECB and Fed expectations."
+ },
+ {
+  "id": 45,
+  "t": "45. The Economic Calendar: Events That Move Markets",
+  "c": "High impact events\nNFP (Non-Farm Payrolls): US jobs, first Friday of the month, 8:30 in New York (16:30 Nairobi in winter, 15:30 in summer).\nCPI (inflation): US, UK, eurozone and others. Moves rate expectations.\nCentral bank decisions and press conferences.\nGDP, retail sales, unemployment, PMI (business surveys), ISM.\nOil inventories on Wednesdays (oil, CAD).\nSpeeches by Fed, ECB and BoE heads.\n\nHow to handle news\nCheck the calendar every day (Forex Factory, red folder events).\nSpreads widen and price can jump past stops (slippage).\nOptions: stay flat, cut size, widen the stop, or take profit before.\nDo not chase the first spike. Direction often reverses within minutes.\nCompare actual vs forecast vs previous. The surprise creates the move."
+ },
+ {
+  "id": 46,
+  "t": "46. Sessions and the Best Pairs to Trade (Nairobi Time)",
+  "c": "Times below are Nairobi (UTC+3) in northern winter. In northern summer (clocks forward) London and New York open one hour earlier on your clock.\n\nSydney: 01:00 to 10:00. Quiet. AUD, NZD pairs.\nTokyo: 03:00 to 12:00. JPY, AUD, NZD pairs. Tends to range.\nLondon: 10:00 to 19:00. The busiest session. EUR, GBP, CHF pairs, EURGBP, gold.\nNew York: 15:00 to 00:00. USD pairs, USDCAD, oil, indices, gold.\nLondon and New York overlap: 15:00 to 19:00. Highest volume and best moves for EURUSD, GBPUSD, gold.\n\nPractical\nTrade when your pair is active. Avoid the dead hour after New York closes (spreads widen).\nAsian session: range strategies. London open: breakouts of the Asian range. Overlap: trends.\nFriday late afternoon: moves fade and spreads can widen. Weekend gap risk."
+ },
+ {
+  "id": 47,
+  "t": "47. Execution, Costs and Account Mechanics",
+  "c": "Costs\nSpread: ask minus bid, paid on entry. Commission: charged per lot on ECN accounts. Swap: overnight interest. Slippage: fill at a worse price than expected during fast markets.\n\nAccount terms\nBalance: money without open trades. Equity: balance plus floating profit and loss. Used margin: locked for open trades. Free margin: equity minus used margin. Margin level = equity ÷ used margin × 100.\nMargin call: warning when margin level falls low. Stop out: the broker closes trades automatically at a set level.\n\nBroker types\nMarket maker: takes the other side, fixed or variable spread. ECN or STP: routes to liquidity providers, raw spread plus commission.\n\nHabits\nKnow the spread before you enter. Gold and exotic spreads grow on news and at rollover. Use stops. Keep margin level well above the stop-out level. Check that your broker is regulated."
+ },
+ {
+  "id": 48,
+  "t": "48. Strategy Playbook with Rules",
+  "c": "No strategy wins every time. Write the rules, test them, then trade them.\n\n1. Trend pullback. Higher time frame trend (price above 200 EMA). Wait for a pullback to a 20 or 50 EMA, support or the 50% to 61.8% Fibonacci level. Enter on a bullish candle. Stop below the swing low. Target 2R or the last high.\n2. Breakout. Mark a clear range or consolidation. Enter on a strong close beyond the edge. Stop inside the range. Avoid breakouts into big news. False breakouts are common, so wait for the close.\n3. Range reversal. Price repeatedly rejects the same support and resistance. Sell near the top, buy near the bottom, take profit mid-range or opposite edge. Stop outside the range. Stop trading it once a breakout appears.\n4. London breakout. Mark the Asian session high and low. Trade the break at London open, in the direction of the higher time frame.\n5. Carry. Hold a high-rate currency against a low-rate one for swap income, only while the trend and risk mood agree. Dangerous in sudden risk-off.\n6. News. Wait for the first spike, then trade the retest of the broken level. Advanced.\n\nFor every strategy write: market, time frame, entry, stop, target, risk per trade, when not to trade."
+ },
+ {
+  "id": 49,
+  "t": "49. Candlestick Pattern Encyclopedia",
+  "c": "Patterns matter only at important levels and with the trend.\n\nSingle candles\nDoji: open equals close. Indecision.\nHammer: small body, long lower wick, after a fall. Possible bottom.\nHanging man: same shape after a rise. Possible top.\nShooting star: long upper wick after a rise. Rejection of highs.\nInverted hammer: long upper wick after a fall.\nMarubozu: big body with no wicks. Strong momentum.\nSpinning top: small body, wicks both sides. Indecision.\n\nTwo candles\nBullish engulfing: a green body fully covers the previous red. Bearish engulfing is the reverse.\nPiercing line and dark cloud cover: close beyond the midpoint of the previous candle.\nHarami: small body inside the previous large body. Pause.\nTweezer tops and bottoms: two equal highs or lows.\n\nThree candles\nMorning star: down candle, small candle, strong up candle. Reversal up.\nEvening star: the opposite.\nThree white soldiers and three black crows: three strong candles in a row, continuation or reversal.\n\nWicks show rejection. Bodies show who won the period. Wait for the candle to close."
+ },
+ {
+  "id": 50,
+  "t": "50. Fibonacci and Pivot Points in Depth",
+  "c": "Fibonacci retracements: draw from swing low to swing high in an uptrend. Common levels: 23.6, 38.2, 50, 61.8, 78.6 percent. Many traders focus on 38.2 to 61.8 for pullback entries.\nExtensions (targets): 127.2, 161.8 percent of the previous swing.\nConfluence: a Fibonacci level that also matches support, a moving average or a round number is stronger.\n\nPivot points (from the previous day's high H, low L, close C)\nP = (H + L + C) ÷ 3\nR1 = 2P − L. S1 = 2P − H.\nR2 = P + (H − L). S2 = P − (H − L).\nPrice often reacts at P, R1 and S1. Intraday traders use them as targets.\n\nRound numbers (1.1000, 150.00, 4,000 on gold) often act as support or resistance.\n\nFibonacci and pivots are not magic. They work because many traders watch them. Always use a stop."
+ },
+ {
+  "id": 51,
+  "t": "51. Liquidity, Imbalance and Market Structure",
+  "c": "Where do stops sit? Above recent highs and below recent lows. Large players need liquidity to fill big orders, so price often runs to those areas before reversing. This is called a liquidity sweep or stop hunt.\n\nConcepts\nBreak of structure (BOS): price breaks the last swing in the trend direction, trend continues.\nChange of character (CHoCH): price breaks the last swing against the trend, possible reversal.\nFair value gap or imbalance: a fast move that leaves a gap between candle 1 and candle 3 wicks. Price often returns to fill part of it.\nOrder block: the last opposite candle before a strong move. Treated as a zone where orders may remain.\nPremium and discount: sell in the upper half of a range, buy in the lower half.\n\nUse them carefully. Many of these ideas are subjective and not proven. Define them with exact rules, test them on charts, and keep your stop outside obvious liquidity."
+ },
+ {
+  "id": 52,
+  "t": "52. Correlation Cheat Sheet",
+  "c": "Moves in the same direction (positive)\nEURUSD and GBPUSD. AUDUSD and NZDUSD. AUDUSD and gold. AUDJPY and stock indices. USDJPY and US 10 year yields.\n\nMoves in opposite directions (negative)\nEURUSD and USDCHF (strong). EURUSD and the US dollar index. Gold and the US dollar. USDCAD and oil.\n\nWhy it matters\nBuying EURUSD and GBPUSD at the same time is mostly one bet on USD weakness, so your real risk is double.\nBuying EURUSD and USDCHF is a hedge that nearly cancels out.\nCorrelations change over time. Check on D1 charts for the last 3 to 6 months.\n\nRule: treat strongly correlated trades as one position and split the risk between them."
+ },
+ {
+  "id": 53,
+  "t": "53. Risk Math Every Trader Must Know",
+  "c": "Recovering from a loss needs a bigger gain\n10% loss needs 11.1% to recover. 20% needs 25%. 30% needs 42.9%. 50% needs 100%.\n\nBreak-even win rate = 1 ÷ (1 + reward-to-risk), before costs\n1:1 needs 50%. 1:2 needs 33.3%. 1:3 needs 25%.\n\nExpectancy per trade = win rate × average win − loss rate × average loss\nExample: 40% wins, average win 2R, average loss 1R: 0.4 × 2 − 0.6 × 1 = +0.2R per trade.\n\nLosing streaks happen. With a 50% win rate, 7 losses in a row will occur sometimes. At 1% risk you lose about 7%. At 10% risk you lose most of the account.\n\nPractical\nRisk 0.5% to 1% per trade. Cap total open risk (for example 3%). Daily loss limit (for example 2%). Stop for the day when you hit it."
+ },
+ {
+  "id": 54,
+  "t": "54. Daily Routine and Pre-Trade Checklist",
+  "c": "Before the session\nCheck the economic calendar and news. Mark higher time frame levels (D1, H4). Note the trend. Decide which pairs you will trade today.\n\nPre-trade checklist (all must be yes)\nDoes it match my written strategy?\nIs the higher time frame trend aligned?\nIs the stop at a logical level, and is the reward at least 1.5 to 2 times the risk?\nIs risk 1% or less, and total open risk within my limit?\nIs the spread normal and no major news in the next 30 minutes?\nAm I calm and rested, not chasing a loss?\n\nAfter the trade\nScreenshot the entry and exit. Record pair, reason, risk, result and emotion in your journal.\n\nWeekly\nReview all trades. Count rule breaks. Find your best pair, session and setup. Cut what loses."
+ },
+ {
+  "id": 55,
+  "t": "55. 12 Month Roadmap to Expert",
+  "c": "Becoming consistent takes time. Most retail traders lose money, so plan for years rather than weeks.\n\nMonths 1 to 2: lessons 1 to 9, learn pips, lots, leverage and order types. Open a demo account.\nMonths 3 to 4: charts, candlesticks, trends, support and resistance. Practice marking levels daily.\nMonths 5 to 6: indicators, Fibonacci, risk management. Choose one pair and one time frame.\nMonths 7 to 8: write one complete strategy. Backtest at least 100 trades.\nMonths 9 to 10: forward test on demo with a journal. Track expectancy and drawdown.\nMonth 11: add a second pair or gold only if the first is profitable.\nMonth 12: if the demo results are consistent for 3 months or more, go live with the smallest size and strict risk.\n\nHabits of experts: protect capital first, follow rules, review every week, accept losses, keep learning, and never risk money you cannot afford to lose.\n\nThis is education, not financial advice, and no strategy guarantees profit."
+ },
+ {
+  "id": 56,
+  "t": "56. Forex Glossary",
+  "c": "Ask: price to buy. Bid: price to sell. Base: first currency in a pair. Quote: second currency.\nPip: standard smallest price step (0.0001, or 0.01 for JPY). Pipette: tenth of a pip.\nLot: 100,000 units. Mini 10,000. Micro 1,000.\nLeverage: borrowed exposure. Margin: deposit needed to open a trade.\nLong: buy. Short: sell.\nStop loss: closes a losing trade. Take profit: closes a winning trade. Trailing stop: follows price.\nSlippage: fill at a different price. Gap: price jump between candles.\nSwap: overnight financing. Rollover: daily time swap is applied.\nDrawdown: fall from a peak in equity.\nHedge: opening a position that offsets another.\nScalping: very short trades. Day trading: closes before day end. Swing trading: days to weeks.\nVolatility: size of price swings. ATR: average true range.\nRisk-on, risk-off: investor mood.\nSpread, commission, DXY (dollar index), NFP, CPI, FOMC, ECN, CFD."
+ }
+]

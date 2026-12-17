@@ -1,0 +1,11 @@
+name = "nector-bot"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[ai]
+binding = "AI"
+
+# Optional: gives the Telegram bot a 1-hour memory. Create with:  npx wrangler kv namespace create HISTORY
+# [[kv_namespaces]]
+# binding = "HISTORY"
+# id = "PASTE_ID_HERE"

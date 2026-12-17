@@ -1,0 +1,41 @@
+NECTOR FULL SYSTEM  (desktop app + MySQL + Cloudflare worker for Telegram and app chat)
+
+1. WORKER (Cloudflare)
+   - Replace your worker code with worker/worker.js
+   - Bindings: add Workers AI, variable name AI
+   - Secrets: TD_KEY (Twelve Data), TG_TOKEN (NEW token from @BotFather /revoke),
+              TG_SECRET (secret_token used in setWebhook), APP_SECRET (any long random string)
+   - Run setWebhook again with the new token.
+
+2. APP
+   - Nector\App.config: set WorkerKey to the same value as APP_SECRET (WorkerUrl is already set).
+   - Open Nector.sln, Build > Rebuild Solution, press F5.
+   - bin\ and obj\ hold the OLD build; the changes only take effect after a rebuild.
+
+3. PHONE ALERTS
+   - In Telegram send  /id  to your bot. It replies with your chat ID.
+   - In Nector, Signals tab, type:   telegram YOUR_BOT_TOKEN YOUR_CHAT_ID
+
+4. AUTO-SCAN, GET READY, THEN CONFIRM
+   - Nector opens on a trading tab and starts Scan pairs + Signals only + Auto by itself.
+   - Every minute, just after the candle closes, all ticked pairs are read in ONE request. The best pair whose
+     checks all agree (and whose 5-minute trend agrees) is sent within seconds as:
+         GET READY (Olymp Trade): EUR/USD BUY [A] at 12:01 (found in 6s). Do not trade yet.
+   - Entry time is the start of a fresh candle, 40 to 100 seconds later. At that time the signal is read again.
+         ENTER NOW (Olymp Trade): EUR/USD BUY    or    CANCELLED (Olymp Trade): EUR/USD BUY. Do not trade.
+   - Needs: Twelve Data key saved (Signals tab: key YOUR_KEY), pairs ticked (Pairs button), WebView2 set up.
+   - Turn off auto-start with AutoScanOnOpen = false in App.config.
+   - Twelve Data free plan = 8 credits a minute: tick about 5 or 6 pairs, and scan on ONE tab at a time.
+
+5. TWO TRADING TABS - EVERY SIGNAL SAYS WHICH ONE IT IS FOR
+   - On screen: "GET READY (MetaTrader 5): ...", "ENTER NOW (Olymp Trade): ..." and so on.
+   - Telegram: each alert starts with a line [OLYMP TRADE] or [METATRADER 5].
+   - History (Pair / source column): "Olymp EUR/USD" or "MT5 EUR/USD".
+   - Olymp Trade: chart on screen is also checked at the entry time (both must agree).
+   - MetaTrader 5: the MetaTrader 5 web terminal (trade.mql5.com) inside Nector. Choose your broker server and sign in
+     there. Its own pair list (Pairs button) is separate; use your broker's symbol names. The entry-time check uses
+     fresh Twelve Data prices only (the chart reader is tuned for Olymp Trade, so it is not used on MT5).
+   - Which tab scans on open: AutoScanPlatform in App.config = olymp or mt5. The other tab scans only when you press Auto.
+   - MetaTrader 5 trades use lot size, stop loss and take profit, not an Up/Down expiry. A signal is only a direction.
+
+Screenshot reading (ChartVision) still needs an Anthropic key; chat does not.
